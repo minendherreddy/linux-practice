@@ -1,1 +1,19 @@
+/etc/passwd = will be contaning user details
+/etc/shadow = will be contaning password related details
+
+sudo useradd joker - will create a user with out home directory
+sudo  useradd -m joker - will create a user with home directory so that user can add his own files and manage settings.
+
+su - joker = to switch the user to joker
+sudo passwd joker = to set the password for the user joker.
+
+sudo usermod -d /home/name_change joker - this will change the user homedirectory name to name_change.
+sudo usermod -s /home/bash joker = this will  change the shell to bash.
+
+sudo usermod -aG sudo joker1 = will be adding the user joker1 into the sudo group.
+
+sudo passwd -l joker1 = will be locking the user joker1
+sudo passwd -u joker = will unlocking that user account( joker).
+
+sudo userdel -r joker1 = will the user joker1
 
