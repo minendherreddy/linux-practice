@@ -21,3 +21,5 @@ chmod a+x file.txt -- will add execute permission to all the members of the file
 -w -- remove write permission.
 chmod -R u+x directory -- will add execute permission to the all the files and sub-directories of the directory mentioned.
 chmod u+x directory -- will only add execute permission to the directory itself.
+sudo chown root:root new_dir = will only change the ownership of the directory no the files and sub directories in the new_dir
+sudo chown -R root:root new_dir = will change the ownership of all the files and subdirectories inside new_dir
